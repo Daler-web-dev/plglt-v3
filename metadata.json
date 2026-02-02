@@ -1,0 +1,9 @@
+
+{
+  "name": "Polyglot English School",
+  "description": "Bold, modern English language school in Uzbekistan. Master English with the best native speakers and a proven methodology.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
